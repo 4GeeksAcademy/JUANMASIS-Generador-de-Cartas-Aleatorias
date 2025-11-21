@@ -1,5 +1,39 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+.card-custom {
+  width: 260px;
+  height: 380px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  position: relative;
 }
+
+/* Esquinas */
+.corner {
+  position: absolute;
+  font-size: 46px;
+}
+
+.top {
+  top: 10px;
+  left: 14px;
+}
+
+.bottom {
+  bottom: 10px;
+  right: 14px;
+}
+
+/* Valor del centro */
+.value {
+  font-size: 90px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Colores por palo */
+.spade, .club { color: black; }
+.heart, .diamond { color: red; }
